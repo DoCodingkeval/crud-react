@@ -14,9 +14,7 @@ const Home = () => {
 
 
     useEffect(() => {
-        if (localStorage.length > 0) {
-            localStorage.setItem("projectData", JSON.stringify(projects));
-        }
+        localStorage.setItem("projectData", JSON.stringify(projects));
     }, [projects]);
 
     return (
